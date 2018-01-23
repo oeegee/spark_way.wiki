@@ -8,4 +8,4 @@ Driver - 값을 add 할 수 있다.
 Executor - 값을 get 할수 있다. (add 불가능)
 
 참조
-[http://www.awesomestats.in/spark-architecuture-3/]
+<http://www.awesomestats.in/spark-architecuture-3/>
